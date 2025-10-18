@@ -1,6 +1,6 @@
 name: "Action-Cache Cleaner"
 description: "Cache cleaner for GitHub Actions"
-author: "Class-Widgets"
+author: "baiyao105"
 
 branding:
   icon: "trash-2"
